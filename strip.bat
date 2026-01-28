@@ -1,0 +1,1 @@
+arm-none-eabi-strip --strip-unneeded target/thumbv7em-none-eabihf/release/testRNG
